@@ -1,0 +1,6 @@
+{
+  "name": "Ashenvale: Warden of the Eclipse",
+  "description": "A 3D action-adventure RPG with dynamic day/night cycles, weather, procedural PBR worlds, real-time melee combat, and multi-phase boss battles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
